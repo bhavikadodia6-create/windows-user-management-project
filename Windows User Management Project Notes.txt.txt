@@ -1,0 +1,63 @@
+1. Project Title
+
+Windows User Management & Access Control Project
+
+2. Project Objective
+
+To practice Windows user account management, password management, account status control, user permissions, access restrictions, and basic troubleshooting using Windows administrative tools and Command Prompt.
+
+3. Tool Used :
+
+- Windows 11
+- Command prompt
+- Local Users and Groups
+- Windows File and Folder permissions
+
+
+4. Task Performed
+
+1. created and Configured a Windows a test user account named testuser.
+2. Set and Reset the testuser password using Command Prompt.
+3. Verified the user account details and account status.
+4. Logged in as in testuser and verified the active user using the whoami command.
+5. Configured and tested file and folder access permissions.
+6. Restricted testuser access to a protected folder.
+7. Disabled the testuser account to simulate an account access issue.
+8. Verified that the account was disabled successfully. 
+9. Re-enabled the testuser account and verified that if was active again. 
+
+5. Command Used
+
+- net user
+- net user testuser
+- net user testuser *
+- net user testuser /active:no
+- net user testuser /active:yes
+- whoami
+
+6. Permission Testing
+
+the testuser account was used to test access to a protected folder. Folder permissions were configured so that the users group had read-only access. The test confirmed that permissions can be used to control what a user can access  and modify.
+
+7. Troubleshooting Scenario
+
+A user access issue was simulated by disabling the testuser account. The account status was checked using the net user testuser command, which should that the account was inactive. The account was then re-enabled using the net user testuser /active:yes command. the account status was verified again to confirm that access had been restored. 
+
+8. Result
+
+Successfully created and managed a window local user account, configured a password, verified account status, tested user login,                                           configured folder permissions, restricted user access, and performed account disabled and re-enabled troubleshooting.
+
+9. Skills Demonstrated 
+
+- Windows local user account management 
+- command prompt administration 
+- Password and account status management 
+- user login verification 
+- File and folder permissions
+- Access control 
+- Basic Windows troubleshooting 
+- problem identification and resolution 
+
+10. Conclusion 
+
+This project provided practical experience in Windows user account management and basic IT troubleshooting. I learned how to create and manage user accounts, configure permissions, disable and enable accounts, verify account status, and troubleshoot user access issues. These skills are useful for providing desktop support and resolving common Windows user access problems. 
